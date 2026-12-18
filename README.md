@@ -6,16 +6,16 @@ Most files are sheets, not single frames. Dimensions are multiples of the 32×32
 
 | Folder | Files | Size | Common size |
 |---|---|---|---|
-| itens | 65,681 | 264 MB | 32×32 |
-| effects | 6,433 | 619 MB | 64×512 |
+| itens | 65,693 | 264 MB | 32×32 |
+| effects | 6,438 | 619 MB | 64×512 |
 | outfits | 11,049 | 244 MB | 256×192 |
-| missiles | 773 | 16 MB | 96×96 |
+| missiles | 775 | 16 MB | 96×96 |
 
-4,620 items, 371 outfits, 91 effects and 15 missiles were empty and were not included.
+4,608 items, 371 outfits, 105 effects and 15 missiles were empty and were not included.
 
 Names carry the sprite id from the `.dat`, zero-padded, so they sort the way you'd expect: `item_00100.png`, `outfit_11386.png`, `effect_0001.png`, `missile_001.png`.
 
-Folders on GitHub cap at 1,000 files, split by id range (`itens/00000-00999/`, `effects/2000-2999/`). `missiles` stays flat at 773.
+Folders on GitHub cap at 1,000 files, split by id range (`itens/00000-00999/`, `effects/2000-2999/`). `missiles` stays flat at 775.
 
 The PNGs are bare: `IHDR`, `IDAT`, `IEND` and nothing else.
 
